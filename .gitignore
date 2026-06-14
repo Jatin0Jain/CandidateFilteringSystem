@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+.streamlit/
+
+# Datasets and large files
+*.npy
+*.parquet
+*.jsonl
+[PUB] India_runs_data_and_ai_challenge/
+
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# System
+.DS_Store
+Thumbs.db
